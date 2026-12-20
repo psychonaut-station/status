@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.byond.com.ico",
     "slug": "byond",
     "status": "up",
-    "uptime": "56.43%",
+    "uptime": "56.44%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "85.76%",
-    "time": 483,
-    "timeDay": 762,
-    "timeWeek": 663,
-    "timeMonth": 813,
+    "uptimeYear": "85.79%",
+    "time": 484,
+    "timeDay": 726,
+    "timeWeek": 644,
+    "timeMonth": 809,
     "timeYear": 512,
     "dailyMinutesDown": {
       "2026-02-09": 1312,
@@ -66,8 +66,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -82,8 +81,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 740,
-    "timeDay": 800,
-    "timeWeek": 758,
+    "timeDay": 761,
+    "timeWeek": 769,
     "timeMonth": 771,
     "timeYear": 739,
     "dailyMinutesDown": {}
@@ -100,7 +99,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 122,
-    "timeDay": 129,
+    "timeDay": 122,
     "timeWeek": 126,
     "timeMonth": 128,
     "timeYear": 122,
@@ -116,11 +115,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "85.76%",
+    "uptimeYear": "85.79%",
     "time": 604,
-    "timeDay": 557,
-    "timeWeek": 568,
-    "timeMonth": 599,
+    "timeDay": 548,
+    "timeWeek": 577,
+    "timeMonth": 595,
     "timeYear": 605,
     "dailyMinutesDown": {
       "2026-02-09": 1312,
@@ -173,8 +172,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -189,9 +187,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 565,
-    "timeDay": 584,
-    "timeWeek": 590,
-    "timeMonth": 576,
+    "timeDay": 511,
+    "timeWeek": 593,
+    "timeMonth": 574,
     "timeYear": 567,
     "dailyMinutesDown": {
       "2026-04-29": 52,
