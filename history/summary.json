@@ -9,7 +9,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "86.71%",
+    "uptimeYear": "86.72%",
     "time": 487,
     "timeDay": 737,
     "timeWeek": 710,
@@ -90,18 +90,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "game-server",
     "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.73%",
+    "uptimeDay": "94.61%",
+    "uptimeWeek": "99.23%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "99.99%",
     "time": 122,
     "timeDay": 120,
     "timeWeek": 123,
     "timeMonth": 126,
     "timeYear": 122,
     "dailyMinutesDown": {
-      "2026-12-23": 0
+      "2026-12-23": 78
     }
   },
   {
@@ -114,7 +114,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "86.71%",
+    "uptimeYear": "86.72%",
     "time": 604,
     "timeDay": 558,
     "timeWeek": 577,
