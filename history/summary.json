@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.byond.com.ico",
     "slug": "byond",
     "status": "up",
-    "uptime": "57.41%",
+    "uptime": "57.43%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "89.34%",
+    "uptimeYear": "89.42%",
     "time": 517,
-    "timeDay": 760,
-    "timeWeek": 664,
-    "timeMonth": 693,
-    "timeYear": 534,
+    "timeDay": 888,
+    "timeWeek": 677,
+    "timeMonth": 696,
+    "timeYear": 535,
     "dailyMinutesDown": {
       "2026-02-09": 1312,
       "2026-02-08": 1440,
@@ -53,8 +53,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -69,8 +68,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 736,
-    "timeDay": 569,
-    "timeWeek": 542,
+    "timeDay": 612,
+    "timeWeek": 551,
     "timeMonth": 658,
     "timeYear": 737,
     "dailyMinutesDown": {}
@@ -87,7 +86,7 @@
     "uptimeMonth": "98.98%",
     "uptimeYear": "99.91%",
     "time": 122,
-    "timeDay": 126,
+    "timeDay": 131,
     "timeWeek": 117,
     "timeMonth": 123,
     "timeYear": 122,
@@ -105,10 +104,10 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "89.34%",
+    "uptimeYear": "89.42%",
     "time": 603,
-    "timeDay": 610,
-    "timeWeek": 506,
+    "timeDay": 509,
+    "timeWeek": 510,
     "timeMonth": 554,
     "timeYear": 604,
     "dailyMinutesDown": {
@@ -149,8 +148,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -165,9 +163,9 @@
     "uptimeMonth": "99.29%",
     "uptimeYear": "99.91%",
     "time": 567,
-    "timeDay": 582,
-    "timeWeek": 572,
-    "timeMonth": 556,
+    "timeDay": 702,
+    "timeWeek": 582,
+    "timeMonth": 558,
     "timeYear": 568,
     "dailyMinutesDown": {
       "2026-04-29": 52,
